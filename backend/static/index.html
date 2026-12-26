@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PivotPath</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>PivotPath</h1>
+    <p>Can't land your dream role yet? Find the smartest path in.</p>
+  </header>
+
+  <main>
+    <form id="career-form">
+
+    <label for="resume">Upload your resume (PDF or TXT), optional</label>
+<input type="file" id="resume" accept=".pdf,.txt">
+<p id="resume-status"></p>
+
+<label for="skills">Your skills (you can edit these)</label>
+<textarea id="skills" rows="3"
+  placeholder="e.g. Python, SQL, Machine Learning, HTML, React"></textarea>
+
+  <label for="track">What have you mainly prepared for?</label>
+  <select id="track">
+    <option value="">Select one</option>
+    <option value="data_science">Data Science / ML</option>
+    <option value="frontend">Frontend Development</option>
+    <option value="backend">Backend Development</option>
+    <option value="fullstack">Full Stack Development</option>
+    <option value="testing">Testing / QA</option>
+    <option value="data_analyst">Data Analyst</option>
+    <option value="AI/ML_Engineer">AI/ML Engineer</option>
+    <option value="other">Other</option>
+  </select>
+
+  <label for="goal">Do you have a target IT role?</label>
+  <select id="goal">
+    <option value="">Select one</option>
+    <option value="data_scientist">Data Scientist</option>
+    <option value="ml_engineer">ML Engineer</option>
+    <option value="frontend_dev">Frontend Developer</option>
+    <option value="backend_dev">Backend Developer</option>
+    <option value="data_analyst">Data Analyst</option>
+    <option value="AI/ML_Engineer">AI/ML Engineer</option>
+    <option value="none">Not sure yet</option>
+  </select>
+
+  <label for="urgency">What do you want right now?</label>
+  <select id="urgency">
+    <option value="">Select one</option>
+    <option value="quick">A quick job, any good IT role</option>
+    <option value="particular">A particular role, I can wait</option>
+  </select>
+
+  <label for="experience">Your experience</label>
+  <select id="experience">
+    <option value="">Select one</option>
+    <option value="fresher">Fresher (0 years)</option>
+    <option value="internship">Internship experience</option>
+    <option value="1_2">1-2 years</option>
+    <option value="3_plus">3+ years</option>
+  </select>
+
+  <button type="submit">Find my best role</button>
+</form>
+<div id="result" class="hidden"></div>
+  </main>
+
+  <script src="script.js"></script>
+</script>
+</body>
+</html>

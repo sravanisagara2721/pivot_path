@@ -135,6 +135,15 @@ input[type="file"] {
   color: #4b5563;
 }
 
+#ai-box {
+  margin-top: 16px;
+  padding: 14px;
+  background: white;
+  border-radius: 8px;
+}
 
+#ai-text {
+  white-space: pre-line;
+}
 
 

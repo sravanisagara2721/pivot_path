@@ -7,6 +7,8 @@ from pydantic import BaseModel, Field
 from recommender import recommend as get_recommendation
 from skills_extractor import read_text, extract_skills
 
+from explainer import explain
+
 app = FastAPI(title="PivotPath")
 
 
@@ -20,7 +22,9 @@ class UserData(BaseModel):
 
 @app.post("/recommend")
 def recommend(data: UserData):
-    return get_recommendation(data)
+    result = get_recommendation(data)
+    result["ai_explanation"] = explain(data, result)
+    return result
 
 
 @app.post("/extract-skills")

@@ -51,7 +51,15 @@ function showResult(data) {
     <p><strong>Skills you already have:</strong><br>${makeTags(data.skills_you_have)}</p>
     <p><strong>Skills to learn next:</strong><br>${makeTags(data.skills_to_learn)}</p>
     <p><strong>Other options:</strong><br>${makeTags(data.alternatives)}</p>
+        <div id="ai-box" class="hidden">
+      <p><strong>Your personal guide</strong></p>
+      <p id="ai-text"></p>
+    </div>
   `;
+    if (data.ai_explanation) {
+    document.getElementById("ai-text").textContent = data.ai_explanation;
+    document.getElementById("ai-box").classList.remove("hidden");
+  }
 }
 
 
